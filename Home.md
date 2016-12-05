@@ -1,9 +1,10 @@
 Welcome to the AlexaPi4 wiki!
 
-1.Project Objective 
+**1.Project Objective** 
+
 The objective of this project is that the Alexa Voice Service (AVS) allows you to integrate Alexa’s built-in voice capabilities into your connected products. With this AVS, the users allow to request the questions, such as weather, news, and transportation. It can even play music for the users. 
 
-2.Components
+**2.Components**
 
 * A Raspberry Pi
 * A SD Card
@@ -15,9 +16,9 @@ The objective of this project is that the Alexa Voice Service (AVS) allows you t
 Download Link
 Putty: http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
 
-3.Setup Procedures
+**3.Setup Procedures**
 
-Step One: Register for an Amazon Developer Account
+**Step One: Register for an Amazon Developer Account**
 
 Firstly, you should create a free developer account at developer.amazon.com. 
 1.Log into your Amazon Developer Account.
@@ -34,13 +35,13 @@ Firstly, you should create a free developer account at developer.amazon.com.
 12.The Device Details tab is next. Just choose other as category, and write few words in the description. Then, choose “longer than 4 months/TBD”, and 0”0” of the last one. Click Next.
 13.Finally, you can choose “No” in the Amazon Music. Click Save.
 
-Step Two: Clone
+**Step Two: Clone**
  
 1.Open the Terminal application on the Raspberry Pi and type: cd Desktop and press Enter.
 2.Type in git clone https://github.com/sammachin/AlexaPi.git, and press Enter.
 3. Type “cd AlexaPi”.
 
-Step Three: Install Alexa
+**Step Three: Install Alexa**
 
 1.Firstly, you should log in at a new terminal window. The login name is “pi”, and the password is “raspberry”.
 2.Type “sudo ./setup.sh”, and also type “y”.
@@ -53,7 +54,7 @@ Step Three: Install Alexa
 9.Type “sudo nano creds.py”, and go to last one enter “refresh token+=”. Also, put a quote of the following code.
 10.For test it, type “ python main.py”
 
-Step Four: Automatically Start
+**Step Four: Automatically Start**
 
 If you want your raspberry Pi to start AlexaPi automatically, you should finish the following steps.
 1.Type “nano alexa.sh”.
@@ -62,11 +63,11 @@ sudo python /home/pi/AlexaPi/main.py & fi”
 3.Type “crontab –e”.
 4.Type “* * * * * sh /home/pi/alexa.sh”.
 
-Step Five: Talk to Alexa
+**Step Five: Talk to Alexa**
 
 After doing all the steps, you can talk to your raspberry pi. You can ask general questions that involve weather, news, or transportation. Even it can sing a song for you.
 
-4.Summary
+**4.Summary**
 
 In general, the objective is that the Alexa Voice Service (AVS) allows you to integrate Alexa’s built-in voice capabilities into the Raspberry Pi. Once you done this progress, you can successfully ask question to your Raspberry Pi. Also, this setup procedure is a little bit completed that you need to type many code, so you need to type it carefully. If you type code in wrong way, the raspberry pi will not answer the questions that you ask. 
 
