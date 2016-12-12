@@ -4,7 +4,7 @@ Welcome to the AlexaPi4 wiki!
 
 **1.Project Objective**  
 
-The objective of this project is that the Alexa Voice Service (AVS) allows you to integrate Alexa’s built-in voice capabilities into your connected products. With this AVS, the users allow to request the questions, such as weather, news, and transportation. It can even play music for the users. 
+The objective of this project is that the Alexa Voice Service (AVS) allows you to integrate Alexa’s built-in voice capabilities into your connected products. With AVS, the user is able to ask questions, such as weather, news, transportation, etc. It can even do other unique things such as play music for the user. 
 ***
 
 
@@ -26,7 +26,7 @@ Putty: http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html
 
 **Step One: Register for an Amazon Developer Account**
 
-Firstly, you should create a free developer account at developer.amazon.com. 
+First, you must create a free developer account at developer.amazon.com. 
 
 1.Log into your Amazon Developer Account.
 
@@ -38,9 +38,9 @@ Firstly, you should create a free developer account at developer.amazon.com.
 
 5.Click Next.
 
-6.On the Security Profile screen, slick “Create new profile.”
+6.On the Security Profile screen, click “Create new profile.”
 
-7.Under the General tab, next to “Security Profile Name” name your profile. Do the same thing for the description. Click Next.
+7.Under the General tab, (next to “Security Profile Name”) name your profile. Do the same thing for the description. Click Next.
 
 8.Make a note of the Product ID, Client ID, and Client Secret that the site generates for you.
 
@@ -68,11 +68,11 @@ Firstly, you should create a free developer account at developer.amazon.com.
 
 **Step Three: Install Alexa**
 
-1.Firstly, you should log in at a new terminal window. The login name is “pi”, and the password is “raspberry”.
+1.Firstly, you should log in using a new terminal window. The login name is “pi”, and the password is “raspberry”.
 
 2.Type “sudo ./setup.sh”, and also type “y”.
 
-3.Then, it will need you to type the Product ID that you can find it on the security profile of your amazon developer account.
+3.Then, you need to type the Product ID that you can find it on the security profile of your amazon developer account.
 
 4.Copy and paste the Description.
 
@@ -82,7 +82,7 @@ Firstly, you should create a free developer account at developer.amazon.com.
 
 7.Copy and paste the Client Secret.
 
-8.Type your IP address in a new browser, and hit continue. It will allow the Alexa Service in your raspberry pi.
+8.Type your IP address in a new browser and hit continue. This will allow the Alexa Service into your raspberry pi.
 
 9.Type “sudo nano creds.py”, and go to last one enter “refresh token+=”. Also, put a quote of the following code.
 
@@ -106,12 +106,11 @@ sudo python /home/pi/AlexaPi/main.py & fi”
 
 **Step Five: Talk to Alexa**
 
-After doing all the steps, you can talk to your raspberry pi. You can ask general questions that involve weather, news, or transportation. Even it can sing a song for you.
+After doing all the steps, you can talk to your raspberry pi. You can ask general questions that can be found on the internet such as weather, time, etc. By using Alexa, you can do fun and interesting things like have Alexa sing you a song or make a joke.
 ***
 
 
 **4.Summary**
 
-In general, the objective is that the Alexa Voice Service (AVS) allows you to integrate Alexa’s built-in voice capabilities into the Raspberry Pi. Once you done this progress, you can successfully ask question to your Raspberry Pi. Also, this setup procedure is a little bit completed that you need to type many code, so you need to type it carefully. If you type code in wrong way, the raspberry pi will not answer the questions that you ask. 
-
+In general, the objective is that the Alexa Voice Service (AVS) allows you to integrate Alexa’s built-in voice capabilities into the Raspberry Pi. Once you done this progress, you can successfully ask your Raspberry Pi questions and Alexa will provide you with answers that she finds using the internet. This makes the Raspberry Pi more useful in everyday situations as long as the Raspberry Pi is connected to the internet. Also, this setup procedure is a little bit complicated due to the fact that you need to type many codes perfectly, or else the process will not work. If you type code in wrong way, the Raspberry Pi will not be connected to Alexa, and therefore will not be able to answer the questions that you ask. 
 
