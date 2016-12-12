@@ -11,7 +11,8 @@ The objective of this project is that the Alexa Voice Service (AVS) allows you t
 **2.Components**
 
 * A Raspberry Pi
-* A SD Card
+* A Computer/ Laptop
+* An SD Card
 * A Speaker
 * A Microphone
 * A button connected between GPIO 18 and GND
